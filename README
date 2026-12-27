@@ -1,0 +1,15 @@
+# Linux kernel for Xiaomi POCO F5 / Redmi Note 12 Turbo
+
+This is Linux kernel with patches for marble included.
+
+## Build
+
+Make sure you have ARM64 cross-compile toolchain installed.
+
+```sh
+sh build.sh
+```
+
+## Credit
+
+All thanks to [Tatsuki Tanaka](https://github.com/iLtanaka) and [Halhadus](https://github.com/Halhadus) for their incredible work in porting mainline linux kernel to Marble.
