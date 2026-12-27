@@ -8,4 +8,4 @@ export ARCH=arm64
 
 cp -f marble-poco-f5.config .config
 make olddefconfig
-make -j$(nproc) Image.gz dtbs modules
+make -j$(nproc) Image.gz modules qcom/sm7475-xiaomi-marble.dtb

@@ -67,6 +67,9 @@
 &ufs_mem_hc {
 	compatible = "qcom,sm8475-ufshc", "qcom,sm8450-ufshc", "qcom,ufshc",
 		     "jedec,ufs-2.0";
+	clock-names = "core_clk", "bus_aggr_clk", "iface_clk",
+		      "core_clk_unipro", "ref_clk", "tx_lane0_sync_clk",
+		      "rx_lane0_sync_clk", "rx_lane1_sync_clk";
 
 	/delete-property/ freq-table-hz;
 
